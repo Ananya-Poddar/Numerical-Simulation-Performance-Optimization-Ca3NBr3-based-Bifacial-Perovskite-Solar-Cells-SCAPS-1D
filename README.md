@@ -1,0 +1,1 @@
+# Numerical-Simulation-Performance-Optimization-Ca3NBr3-based-Bifacial-Perovskite-Solar-Cells-SCAPS-1D
